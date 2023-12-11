@@ -26,6 +26,8 @@ Of the 62 compounds tested for DENV2 Rdrp IC<sub>50</sub>, 22 compounds showed a
 </p>
 
 
+***
+
 **2023-11-01**  
 Initial expansion of the two top warheads (1 and 2) was done by analyzing the HTS results in DataWarrior and looking for general trends in the data. The results are summarized below:  
 
@@ -35,3 +37,6 @@ Initial expansion of the two top warheads (1 and 2) was done by analyzing the HT
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/9bda3fed-29ff-4148-b11b-17004f69c953)  
 
+
+***
+**2023-11**
