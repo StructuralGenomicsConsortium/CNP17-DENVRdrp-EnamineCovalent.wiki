@@ -50,6 +50,7 @@ Assay interference checks in the DENV2 Rdrp picogreen assay confirmed that a sig
 The Enamine 6K covalent library used in the HTS for this series, has been screened against multiple of our proteins (one CHIKV protein and two SARS proteins). RA-2478 and RA-3118 are active on several of these proteins. Comparing the HTS data for the various proteins it because apparent that warhead 4 seems to be favored in the DENV Rdrp screen over the other warheads. 
 
 <p align="left">
-  <img width="660" height="405" src="https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/a48648f8-3583-4a35-9fb5-8c5476141a7d">
+  <img width="880" height="540" src="https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/53de2fea-6894-41c1-b26d-6b488a772e26">
 </p>  
+
 
