@@ -10,7 +10,7 @@
 
 [[Assay interference]]
 
-[[First expansion suggestion]]
+[[First expansions]]
 
 [[Tools and assays]]
 
