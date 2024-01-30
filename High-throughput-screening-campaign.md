@@ -28,3 +28,6 @@ Initial expansion of the two top warheads (1 and 2) was done by analyzing the HT
 ![image](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/dad52d80-d0f5-4e31-858e-ffd1e21b7998)
 
 
+
+***
+**These efforts were terminated due to several compounds being false positives, please see [Assay Interference](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Assay-interference)**
