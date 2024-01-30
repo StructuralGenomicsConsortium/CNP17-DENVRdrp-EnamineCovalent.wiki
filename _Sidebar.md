@@ -12,20 +12,12 @@
 
 [[First expansions]]
 
-------------------------------
+
+### Biology
 
 [[Tools and assays]]
 
 [[DENV Rdrp]]
-
-
-
-
-### Structure-Activity Relationships
-
-
-
-### Synthetic Chemistry
 
 
 
