@@ -9,5 +9,3 @@ The Enamine 6K covalent library used in the HTS for this series, has been screen
 
 Therefore we decided to explore this warhead as our main effort in this covalent project. 
 
-***
-### Expansion efforts acrylamide RA-2478
