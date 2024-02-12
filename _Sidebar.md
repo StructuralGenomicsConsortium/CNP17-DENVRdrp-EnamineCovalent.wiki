@@ -15,7 +15,7 @@
 
 [[Assay interference]]
 
-[[Expansion - fluorosulfonyl]]
+[[Expansion ‐ fluorosulfonyl]]
 
 
 ### Biology
