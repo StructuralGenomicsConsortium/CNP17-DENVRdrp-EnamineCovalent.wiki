@@ -1,10 +1,12 @@
-### Background
+### General information
 
 [[Rules of Participation]]
 
 [[Origins of this Project]]
 
 [[Other Repositories]]
+
+### Chemistry
 
 [[High-throughput screening campaign]]
 
