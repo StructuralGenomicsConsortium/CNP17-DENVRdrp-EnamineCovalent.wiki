@@ -1,5 +1,5 @@
 
-[Story So Far](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/The-Story-So-Far)
+[Story So Far](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki)
 
 ### General information
 
