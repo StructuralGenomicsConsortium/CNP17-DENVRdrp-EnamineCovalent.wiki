@@ -14,10 +14,12 @@ The compounds represented 4 different covalent warheads outlined below. Warhead 
 </p>  
 
 
-
 Of the [62 compounds tested for DENV2 Rdrp IC<sub>50</sub>](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/blob/main/Covalent%20raw%20data/DENV%20Rdrp%20covalent%20DR%20triplicate.xlsx), 22 compounds showed an IC<sub>50</sub> below 100 μM; 16 compounds with IC<sub>50</sub> below 30 μM. The most hits were with warhead 1 (10 compounds), while warhead 4 only produced 3 hits. As the prevalence seems to be for warhead 1 and 2 these will be the focus of further development. Notable for all hits are that they are all more fragment-like and an expansion should probably focus on expanding the compounds to try and probe the size-limitation of binding pocket.
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/0df53725-046f-4e45-8b50-820ff23dfd40)
+<p align="left">
+  <img width="840" height="760" src="https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/09de5b97-0388-45b4-baad-40dcf67db3ec">
+</p>  
+
 
 
 
