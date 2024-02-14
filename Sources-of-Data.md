@@ -1,0 +1,3 @@
+All data related to this project can be found in the folder [Raw data](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/tree/57a2e8a926a5f304bf26bbb6b506eb6a217c0932/Covalent%20raw%20data) under the tab Code.
+
+[Presentations](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/tree/57a2e8a926a5f304bf26bbb6b506eb6a217c0932/Project%20updates) made for this project are also available in the same area.
