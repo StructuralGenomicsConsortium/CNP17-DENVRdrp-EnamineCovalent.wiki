@@ -1,5 +1,5 @@
 ### Confirming results 
-_**The HTS and subsequent follow up determination of IC<sub>50</sub> for selected compounds for this project was performed by Dr Tina Leisner in the lab of [Dr Ken Pearce](https://pharmacy.unc.edu/research/faculty-labs/pearce-lab/) at the UNC Eshelman School of Pharmacy. All the raw data can be located in [this folder](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/tree/3ded2d768f0f8099d74c734d0b37cd70e802c666/Covalent%20raw%20data) and is also liked below.**_
+_**The assay interference checks for the compounds for this project was performed by Dr Tina Leisner in the lab of [Dr Ken Pearce](https://pharmacy.unc.edu/research/faculty-labs/pearce-lab/) at the UNC Eshelman School of Pharmacy. All the raw data can be located in [this folder](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/tree/3ded2d768f0f8099d74c734d0b37cd70e802c666/Covalent%20raw%20data) and is also liked below.**_
 
 ***
 
