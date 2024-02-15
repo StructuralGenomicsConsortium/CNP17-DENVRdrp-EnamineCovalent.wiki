@@ -18,7 +18,11 @@ Therefore we decided to explore this warhead as our main effort in this covalent
 </p>    
 
 **2023-02-12**
-The selected warhead, the fluorosulfonyl pyridine 
+The selected warhead, the fluorosulfonyl pyridine, is a [known deoxyfluorinating agent](https://doi.org/10.1021/jacs.5b06307) that is able to fluorinate a range of alcohols. Looking only at the fluorosulfonyl, this is a known covalent moiety, that acts through sulfur-fluoride exchange (SuFEx, [as reported in literature](https://doi.org/10.1073/pnas.1909972116)) in a type of click reaction.  
+
+
+
+
 
 
 * **Feb 12 2024: Delivery pending**
