@@ -14,9 +14,8 @@ The Enamine 6K covalent library used in the HTS for this series, has been screen
 Therefore we decided to explore this warhead as our main effort in this covalent project. Because the starting compounds were more like fragments, this initial hit was more explorative with a wide range of compounds included:
 
 <p align="left">
-  <img width="700" height="340" src="https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/1c890fc7-e31c-4eb9-88f2-234c0d9aa15e">
+  <img width="650" height="525" src="https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/4554cbd7-9128-405d-9cfa-3f14cdd0585f">
 </p>    
-
 
 
 **2023-02-12**
@@ -27,7 +26,7 @@ The selected warhead, the fluorosulfonyl pyridine, is a [known deoxyfluorinating
 
 
 
-* **Feb 12 2024: Delivery pending**
+* **March 18: Expansion delivered to the Pearce Lab, tests ongoing**
 
 
 
