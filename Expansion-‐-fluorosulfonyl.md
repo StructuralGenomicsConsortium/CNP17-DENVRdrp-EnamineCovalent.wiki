@@ -26,7 +26,7 @@ The selected warhead, the fluorosulfonyl pyridine, is a [known deoxyfluorinating
 
 
 
-* **March 18: Expansion delivered to the Pearce Lab, tests ongoing**
+* **March 18 2024: Expansion delivered to the Pearce Lab, tests ongoing**
 
 
 
