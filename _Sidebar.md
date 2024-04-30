@@ -32,7 +32,3 @@
 
 [[Sources of Data]]
 
-
-### FAQS
-
-[[Frequently Asked Questions]]
