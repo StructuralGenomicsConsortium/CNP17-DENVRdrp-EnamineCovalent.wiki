@@ -25,7 +25,8 @@ _**This compound was tested further by Mr Simon Walker in the lab of [Dr Matthia
 
 One of the hits from the initial screen was the nitrile-acrylamide RA-3118 with an IC<sub>50</sub> of 6.4 μM in the picogreen assay. When testing the ability to [block function](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/commit/cf6444500de07924b331c454c1614eb1c6fde0c0) of the RdRp in a gel-based assay, the same level of activity was not detected. An IC<sub>50</sub> could be calculated but based on the wide spread of the data point, this value is only an artefact of the program, rather than a true value. It is likely that this compound is also a false positive.   
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/00cb9305-920a-424d-b260-08c3bfb75a05)
+![image](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/cd9fce0d-beff-45d7-83d8-716d026b4bc9)  
+ 
 
 ***
 **April 09 2024: RA-3118 is a false positive, campaign closed**
