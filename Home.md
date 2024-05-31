@@ -9,8 +9,14 @@ To get an overview of the READDI-AViDD project please read the [Rules of Partici
 You can also explore [Other Repositories](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Other-Repositories) related to Dengue RdRp campaign. 
 
 
-***
-***
+***  
+## Latest news:
+**May 31 2024**
+
+The 11 compounds from the [first expansion](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Expansion-%E2%80%90-fluorosulfonyl) have been tested by Jessica Smith at [single-point (10 μM)](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/blob/main/Covalent%20raw%20data/UCL0010_5_28_24_nLuc-SP_Jessica%20Smith.xlsx) in the nano-luciferase antiviral assay. 4 compounds have been move to dose-response, antiviral replication, and cytotoxicity tests.  
+
+
+***  
 ### The Story So Far
 
 In August 2023 we started a [high-throughput screening campaign](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/High-throughput-screening-campaign) of the Dengue Rdrp using a library of covalent ligands from Enamine. From the compounds showing more than 60% inhibition in the picogreen single-point assay we selected 62 compounds for which we determined the IC<sub>50</sub>. This generated 16 compounds with an IC<sub>50</sub> below 30 μM. These compounds carried one of four warheads, with the acrylamides and chloroacetamides showing the most promising IC<sub>50</sub>'s. We initially used the data from the IC<sub>50</sub> screen and the HTS data to explore these two warheads for our first purchased expansion sets. Before this concluded we performed assay interference checks and found that a significant set of the original hits were [false positives](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Assay-interference). This is not unexpected given the reactive nature of the warheads that can make them highly promiscuous. The compounds left as true hits are shown below.
@@ -26,4 +32,4 @@ In this hit-set, two compounds (RA-2041 and -3109) were flagged in online filter
 
 We thus focused our [expansion efforts](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Expansion-%E2%80%90-fluorosulfonyl) on the pyridine fluorosulfonamides RA-3145, -3150, and -3156 as this particular warhead seemed to be favored in DENV RdRp over CHIKV nsp2, SARS CoV2 nsp13, and SARS CoV2 Rdrp. As these compounds were more like fragments, the first expansion set (10 compounds) focused on a fairly wide exploration of the structure activity relationship around these hits.
 
-* **April 2024: expansion sent for testing, results pending**
+
