@@ -1,0 +1,6 @@
+## Contribution 1
+
+We kindly acknowledge [Dr. Ghayoor Abbas Chotana](https://sbasse.lums.edu.pk/lums_employee/2338) and Iqra Sajid and Ismat Nawaz from his research group, for their contributions to this project. These compounds are on route to UCL to join the compound pipeline for this project:
+
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/2eef12e6-524f-4509-b76a-b56ba607e02c)
