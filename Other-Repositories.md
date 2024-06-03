@@ -5,3 +5,5 @@ CNP11: [DENVRdrp LifeChem diversity set - HTS](https://github.com/StructuralGeno
 CNP17: [DENVRdrp Enamine covalent set - HTS](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent)  
 CNP18: [DENVRdrp Green site exploration - virtual screening](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen)  
 CNP26: [DENVRdrp identifying a suitable reference compound](https://github.com/StructuralGenomicsConsortium/CNP26_DENVRdrp_ReferenceCmpds)  
+
+If you are keen to learn about repositories for other viral targets we are working on, please check out this [spreadsheet](https://tinyurl.com/READDIAC) for an overview.
