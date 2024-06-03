@@ -10,12 +10,6 @@ You can also explore [Other Repositories](https://github.com/StructuralGenomicsC
 
 
 ***  
-## Latest news:
-**May 31 2024**
-
-The 11 compounds from the [first expansion](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Expansion-%E2%80%90-fluorosulfonyl) have been tested by Jessica Smith in the nano-luciferase antiviral assay -> 4 compounds have been move to dose-response, antiviral replication, and cytotoxicity tests.  
-
-
 ***  
 ### The Story So Far
 
@@ -31,5 +25,12 @@ _Figure 1: Hits from the HTS of a library of covalent ligands_
 In this hit-set, two compounds (RA-2041 and -3109) were flagged in online filtering tools as possible PAINs (structures not related to the warheads) and were not explored further. Ligand RA-2478 and -3118 were hits in other screening campaigns using the same library. Acrylamide RA-2478 was of specific concerns as it showed activity against CHIKV nsp2, SARS CoV2 nsp13, and SARS CoV2 Rdrp. A small [expansion set](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Expansion---acrylamide) of three compounds was purchased and confirmed RA-2478 was not a suitable compound for further exploration; two of the compounds were inactive and the last was highly active but clearly a false positive. Additional tests on RA-3118 in a gel-based DENV2 RdRp interaction assay showed that RA-3118 is also a [false positive](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Expansion---acrylamide#acrylamide-ra-3118), unable to block the function or the RdRp.  
 
 We thus focused our [expansion efforts](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Expansion-%E2%80%90-fluorosulfonyl) on the pyridine fluorosulfonamides RA-3145, -3150, and -3156 as this particular warhead seemed to be favored in DENV RdRp over CHIKV nsp2, SARS CoV2 nsp13, and SARS CoV2 Rdrp. As these compounds were more like fragments, the first expansion set (10 compounds) focused on a fairly wide exploration of the structure activity relationship around these hits.
+
+ 
+***
+### Latest news:
+**May 31 2024**
+
+The 11 compounds from the [first expansion](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Expansion-%E2%80%90-fluorosulfonyl) have been tested by Jessica Smith in the nano-luciferase antiviral assay -> 4 compounds have been move to dose-response, antiviral replication, and cytotoxicity tests.  
 
 
