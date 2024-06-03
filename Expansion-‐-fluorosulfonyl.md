@@ -34,7 +34,7 @@ An [Open Call](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-En
 ***
 
 
-**May 31 2024**
+**2024-05-31**
 
 The 11 compounds from the [first expansion](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Expansion-%E2%80%90-fluorosulfonyl) have been tested by Jessica Smith at [single-point (10 μM)](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/blob/main/Covalent%20raw%20data/UCL0010_5_28_24_nLuc-SP_Jessica%20Smith.xlsx) in the nano-luciferase antiviral assay. 4 compounds have been move to dose-response, antiviral replication, and cytotoxicity tests:
 
