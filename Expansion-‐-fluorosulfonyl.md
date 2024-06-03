@@ -18,15 +18,29 @@ Therefore we decided to explore this warhead as our main effort in this covalent
 </p>    
 
 
-**2023-02-12**
-The selected warhead, the fluorosulfonyl pyridine, is a [known deoxyfluorinating agent](https://doi.org/10.1021/jacs.5b06307) that is able to fluorinate a range of alcohols. Looking only at the fluorosulfonyl, this is a known covalent moiety, that acts through sulfur-fluoride exchange (SuFEx, [as reported in literature](https://doi.org/10.1073/pnas.1909972116)) in a type of click reaction.   
+***
+
+**2024-02-12**  
+The selected warhead, the fluorosulfonyl pyridine, is a [known deoxyfluorinating agent](https://doi.org/10.1021/jacs.5b06307) that is able to fluorinate a range of alcohols. Looking only at the fluorosulfonyl, this is a known covalent moiety, that acts through sulfur-fluoride exchange (SuFEx, [as reported in literature](https://doi.org/10.1073/pnas.1909972116)) in a type of click reaction.    
 
 
 
+***
+**2024-04-30**
+
+An [Open Call](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/issues/1) has gone out to try and source more of these types of compounds for [continued explorations](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Contribution-via-Open-Call). 
 
 
+***
 
-* **March 18 2024: Expansion delivered to the Gotte Lab, tests ongoing**
+
+**May 31 2024**
+
+The 11 compounds from the [first expansion](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Expansion-%E2%80%90-fluorosulfonyl) have been tested by Jessica Smith at [single-point (10 μM)](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/blob/main/Covalent%20raw%20data/UCL0010_5_28_24_nLuc-SP_Jessica%20Smith.xlsx) in the nano-luciferase antiviral assay. 4 compounds have been move to dose-response, antiviral replication, and cytotoxicity tests:
+
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/bed56fe2-46c0-4592-b8f9-974661be6062)
+
 
 
 
