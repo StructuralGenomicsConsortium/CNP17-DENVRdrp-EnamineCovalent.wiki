@@ -7,6 +7,8 @@
 
 [[Origins of this Project]]
 
+[[People contributing to this project]]
+
 [[Other Repositories]]
 
 ### Chemistry
