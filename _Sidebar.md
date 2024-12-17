@@ -19,7 +19,13 @@
 
 [[Expansion ‐ fluorosulfonyl]]
 
-[[Contribution via Open Call]]
+[[Contribution via Open Call]]  
+
+[[SAR library for RA-20649]]
+
+[[Nelson-Lohmann library]]  
+
+[[SAR library for RA-189160]]  
 
 
 ### Biology
