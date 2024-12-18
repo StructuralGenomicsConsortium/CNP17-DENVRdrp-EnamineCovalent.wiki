@@ -52,11 +52,11 @@ The four compounds of interest (RA-20645, -20647, -20649, and -20650) were teste
 
 ***
 **2024-12-18**  
-The lead compound RA-20649 has been further explored in various assays, and are encourage by the inhibitory effect this compound exhibits in the gelbased assay looking at the DENV2 NS5 RdRp function (IC<sub>50</sub> = 14 μM). The effect of the compound of hmtRNAP was low, indicating low interaction on human RNA-targets. This represents a good therapeutic window in line with the antiviral and whole cell toxicity data. The compound has been tested on SPR but showed no binding. New buffer conditions are being explored to ensure optimal conditions for the protein. It is notable that in SPR the protein needs to disengage from the protein for the measurement to work, with a covalent ligand this is not always the case and that may be the cause of the perceived lack of binding. The aggregation limit is still being explored.  
+The lead compound RA-20649 has been further explored in various assays, and are encourage by the inhibitory effect this compound exhibits in the gelbased assay looking at the DENV2 NS5 RdRp function (IC<sub>50</sub> = 14 μM). The effect of the compound of hmtRNAP was low, indicating low interaction on human RNA-targets. This represents a good therapeutic window in line with the antiviral and whole cell toxicity data. Further the kinetic solubility for the compound was 11.3 μM, which will need to be improved moving forward. The compound has been tested on SPR but showed no binding. New buffer conditions are being explored to ensure optimal conditions for the protein. It is notable that in SPR the protein needs to disengage from the protein for the measurement to work, with a covalent ligand this is not always the case and that may be the cause of the perceived lack of binding. The aggregation limit is still being explored.  
 
 
 
 
 
-![image](https://github.com/user-attachments/assets/ce3ffeb1-6b80-435d-a340-59de098f703e)
+![image](https://github.com/user-attachments/assets/97688d87-ab5d-4300-8bf3-edddd69a1e49)
 
