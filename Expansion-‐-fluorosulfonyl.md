@@ -42,4 +42,26 @@ The 11 compounds from the first expansion have been tested by Jessica Smith at [
 
 
 
+***
+
+**2024-08-01**  
+
+The four compounds of interest (RA-20645, -20647, -20649, and -20650) were tested in the [antiviral activity assay and their cytotoxicity](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/blob/main/Covalent%20raw%20data/UCL0010_7_2_24_EC50EC90Tox_JessicaSmith.xlsx) was determined, as outlined below. Three of the compounds showed poor activity (>10 uM; RA-20645, -20647, -20650) while one compound, RA-20649, showed good antiviral activity on DENV2 (EC<sub>50</sub> (D2) = 4.7 uM. Aggregation studies for this compound indicated it is aggregating < 25 uM and further determination of the aggregation limit is ongoing. None of the compounds showed any toxicity in this cell line (Huh7). All aggregation data can be found [here](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/blob/main/Covalent%20raw%20data/20240619_Data%20summary_Sumera%20Perveen_Aggregation%20and%20PicoGreen_CNP17.xlsx). This compound has also been explored in the picogreen assay that determines RdRp inhibition but the inhibitory effect at 50 uM was low (only 12 %), however this assay might not be suitable to test covalent inhibitors. Thus the compound will be sent for testing in the gelbased assay, as well as for SPR binding tests. We also continue to explore the SAR of this compound through a [small library](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/SAR-library-for-RA-20649). 
+
+
+![image](https://github.com/user-attachments/assets/6daa262c-b1b8-462a-89b8-8dada20bad03)  
+
+
+
+
+
+***
+**2024-12-18**  
+The lead compound RA-20649 has been further explored in various assays, and are encourage by the inhibitory effect this compound exhibits in the gelbased assay looking at the DENV2 NS5 RdRp function (IC<sub>50</sub> = 14 μM). The effect of the compound of hmtRNAP was low, indicating low interaction on human RNA-targets. This represents a good therapeutic window in line with the antiviral and whole cell toxicity data. The compound has been tested on SPR but showed no binding. New buffer conditions are being explored to ensure optimal conditions for the protein. It is notable that in SPR the protein needs to disengage from the protein for the measurement to work, with a covalent ligand this is not always the case and that may be the cause of the perceived lack of binding. The aggregation limit is still being explored.  
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/ce3ffeb1-6b80-435d-a340-59de098f703e)
 
