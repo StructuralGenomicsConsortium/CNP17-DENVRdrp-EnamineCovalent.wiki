@@ -26,9 +26,14 @@ In this hit-set, two compounds (RA-2041 and -3109) were flagged in online filter
 
 We thus focused our [expansion efforts](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Expansion-%E2%80%90-fluorosulfonyl) on the pyridine fluorosulfonamides RA-3145, -3150, and -3156 as this particular warhead seemed to be favored in DENV RdRp over CHIKV nsp2, SARS CoV2 nsp13, and SARS CoV2 Rdrp. As these compounds were more like fragments, the first expansion set (10 compounds) focused on a fairly wide exploration of the structure activity relationship around these hits.
 
-The [first expansion](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Expansion-%E2%80%90-fluorosulfonyl) was tested in single-point in the antiviral assay, showing 4 compounds with >50 % inhibition. In dose-response, one compound showed good antiviral activity, and a good therapeutic window. DLS studies showed the compound is aggregating.
+The [first expansion](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Expansion-%E2%80%90-fluorosulfonyl) was tested in single-point in the antiviral assay, showing 4 compounds with >50 % inhibition. In dose-response, one compound, RA-20649 showed good antiviral activity, and a good therapeutic window. Further studies showed the compound aggregates below 25 μM, and has moderate solubility, shows no binding to the protein on SPR, but inhibits the RdRp function in a gelbased assay as summarized below. This compound will be further explored in a library currently being built by a [collaborator](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/Nelson-Lohmann-library) established via the Open Call. 
 
-![image](https://github.com/user-attachments/assets/dd729294-77f9-4124-aa43-065a56e58bd2)
+In the process of exploring a [second expansion](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/SAR-library-for-RA-20649) for this series, a new non-covalent lead was identified: RA-189160. This compound showed very good antiviral activity and good therapeutic window; it is being explored in a separate [SAR library](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/wiki/SAR-library-for-RA-189160).  
+
+![image](https://github.com/user-attachments/assets/4a57fc99-9eaa-40b2-9687-61f21c34a67f)  
+
+
+
  
 
 
