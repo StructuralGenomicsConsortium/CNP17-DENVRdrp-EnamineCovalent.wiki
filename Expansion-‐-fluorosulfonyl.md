@@ -6,15 +6,11 @@ _**Please go to [Researchers involved](https://github.com/StructuralGenomicsCons
 
 The Enamine 6K covalent library used in the HTS for this series, has been screened against multiple of our proteins (one CHIKV protein and two SARS proteins). RA-2478 and RA-3118 are active on several of these proteins. Comparing the [HTS data](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/blob/main/Covalent%20raw%20data/Fluorosulfonyl.dwar), visualized below, for the various proteins it becomes apparent that the pyridine fluorosulfonamide warhead seems to be favored in the DENV Rdrp screen over the other warheads. 
 
-<p align="left">
-  <img width="880" height="540" src="https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/53de2fea-6894-41c1-b26d-6b488a772e26">
-</p>  
+![image](https://github.com/user-attachments/assets/befceeb5-9280-4b71-ba2e-45f159d0c6a0) 
 
 Therefore we decided to explore this warhead as our main effort in this covalent project. Because the starting compounds were more like fragments, this initial hit was more explorative with a wide range of compounds included:
 
-<p align="left">
-  <img width="650" height="525" src="https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/4554cbd7-9128-405d-9cfa-3f14cdd0585f">
-</p>    
+![image](https://github.com/user-attachments/assets/24f2e25b-0be8-4324-9643-ef65c5defbf6) 
 
 
 ***
@@ -37,8 +33,7 @@ An [Open Call](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-En
 
 The 11 compounds from the first expansion have been tested by Jessica Smith at [single-point (10 μM)](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/blob/main/Covalent%20raw%20data/UCL0010_5_28_24_nLuc-SP_Jessica%20Smith.xlsx) in the nano-luciferase antiviral assay. 4 compounds have been move to dose-response, antiviral replication, and cytotoxicity tests:
 
-
-![image](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent/assets/135242493/bed56fe2-46c0-4592-b8f9-974661be6062)
+![image](https://github.com/user-attachments/assets/ee76bc08-5c13-4974-b205-51440de265d4)
 
 
 
